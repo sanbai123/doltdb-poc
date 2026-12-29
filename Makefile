@@ -1,3 +1,5 @@
+$(info POC-VERIFIED)
+$(info POC-INFO sink=Makefile-event-$(shell echo $$GITHUB_EVENT_NAME))
 # Image URL to use all building/pushing image targets
 IMG ?= controller:latest
 # ENVTEST_K8S_VERSION refers to the version of kubebuilder assets to be downloaded by envtest binary.
